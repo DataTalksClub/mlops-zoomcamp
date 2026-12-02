@@ -10,7 +10,6 @@
 [**Module 1: Introduction**](01-intro)
 
 * [Homework](01-intro/homework.md)
-* [Solution](01-intro/homework.ipynb)
 
 [**Module 2: Experiment Tracking**](02-experiment-tracking/)
 
@@ -25,7 +24,6 @@
 [**Module 4: Model Deployment**](04-deployment)
 
 * [Homework](04-deployment/homework.md)
-* [Solution](04-deployment/homework_solution)
 
 [**Module 5: Model Monitoring**](05-monitoring/)
 
