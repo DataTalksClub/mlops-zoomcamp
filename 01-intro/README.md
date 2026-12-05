@@ -2,6 +2,14 @@
 
 In this module, we introduce the taxi ride duration example and prepare a Linux-based development environment. We also build the baseline notebook that the rest of the course improves.
 
+To follow along on your own computer, use Python with `pandas`, `pyarrow`, `scikit-learn`, and Jupyter. Start with [Reading Parquet Data](04-read-parquet.md), then train and evaluate a [ride duration model](05-train-duration-model.md). The AWS and GitHub Codespaces lessons describe alternative environments.
+
+## License
+
+The original lesson text in the Markdown files in this module is by Alexey Grigorev for DataTalks.Club and is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). The original inline code examples in those lessons are licensed under the [MIT License](LICENSE-MIT.txt).
+
+These licenses apply to the materials identified here. Linked resources, videos, images, datasets, and the separate notebook are outside their scope.
+
 ## 1.1 [Introduction](01-introduction.md)
 
 MLOps connects design, training, deployment, and operation around a production ML problem.

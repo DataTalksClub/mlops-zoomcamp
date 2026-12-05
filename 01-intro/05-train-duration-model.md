@@ -49,12 +49,12 @@ Fit a linear regression model and measure its error with root mean squared error
 
 ```python
 from sklearn.linear_model import LinearRegression
-from sklearn.metrics import mean_squared_error
+from sklearn.metrics import root_mean_squared_error
 
 model = LinearRegression()
 model.fit(X_train, y_train)
 y_pred = model.predict(X_val)
-rmse = mean_squared_error(y_val, y_pred, squared=False)
+rmse = root_mean_squared_error(y_val, y_pred)
 ```
 
 ![The notebook fitting linear regression and calculating the baseline error](images/05-train-duration-model-03-linear-regression.jpg)

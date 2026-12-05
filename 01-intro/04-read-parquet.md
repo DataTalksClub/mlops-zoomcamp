@@ -17,8 +17,9 @@ The NYC taxi dataset used in the training lesson moved from CSV to Parquet. Parq
 Download the January and February files into the data directory:
 
 ```bash
-wget https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2021-01.parquet
-wget https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2021-02.parquet
+mkdir -p data
+wget -P data https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2021-01.parquet
+wget -P data https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2021-02.parquet
 ```
 
 ![The two NYC taxi Parquet files downloading in the terminal](images/04-read-parquet-01-download.jpg)
