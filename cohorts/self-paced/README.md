@@ -5,7 +5,7 @@ at the repository root is fully available for self-paced study: work through
 the modules at your own pace, using the code and notebooks in each module
 directory.
 
-* [Register here](https://courses.datatalks.club/register/mlops-zoomcamp/) to
+* [Register here](https://datatalks.club/courses/register/mlops-zoomcamp/) to
   be notified if a live cohort runs again.
 * [FAQ](https://datatalks.club/faq/mlops-zoomcamp.html)
 

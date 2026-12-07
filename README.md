@@ -11,7 +11,7 @@ Master the fundamentals of MLOps, from training and experimentation to deploymen
 </p>
 
 <p align="center">
-<a href="https://courses.datatalks.club/register/mlops-zoomcamp/"><img src="https://user-images.githubusercontent.com/875246/185755203-17945fd1-6b64-46f2-8377-1011dcb1a444.png" height="50" /></a>
+<a href="https://datatalks.club/courses/register/mlops-zoomcamp/"><img src="https://user-images.githubusercontent.com/875246/185755203-17945fd1-6b64-46f2-8377-1011dcb1a444.png" height="50" /></a>
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@ Master the fundamentals of MLOps, from training and experimentation to deploymen
 | Course materials | [GitHub repository](https://github.com/DataTalksClub/mlops-zoomcamp) |
 | Video lectures | [YouTube playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hIUISrluw_A7wDSmfOhErJK) |
 | Documentation | [Zoomcamp Logistics](https://datatalks.club/docs/courses/zoomcamp-logistics/) · [MLOps Zoomcamp](https://datatalks.club/docs/courses/mlops-zoomcamp/) |
-| Course platform (deadlines, homework) | [courses.datatalks.club](https://courses.datatalks.club/) |
+| Course platform (deadlines, homework) | [datatalks.club/courses](https://datatalks.club/courses) |
 | Slack channel | [#course-mlops-zoomcamp](https://app.slack.com/client/T01ATQK62F8/C02R98X7DS9) |
 | Announcements | [Telegram](https://t.me/dtc_courses) |
 | FAQ | [FAQ document](https://datatalks.club/faq/mlops-zoomcamp.html) |
@@ -71,10 +71,10 @@ There are two ways to follow the course: live and self-paced.
 | Peer Review | ✅ Yes | ❌ No |
 | Certificate | ✅ Yes | ❌ No |
 | Cost | Free | Free |
-| Register | [Get updates](https://courses.datatalks.club/register/mlops-zoomcamp/) | Just start learning! |
+| Register | [Get updates](https://datatalks.club/courses/register/mlops-zoomcamp/) | Just start learning! |
 
 > [!NOTE]
-> We don't plan to run a live cohort in 2026. The course is fully available for self-paced study now. [Register here](https://courses.datatalks.club/register/mlops-zoomcamp/) to be notified if we run a live cohort again.
+> We don't plan to run a live cohort in 2026. The course is fully available for self-paced study now. [Register here](https://datatalks.club/courses/register/mlops-zoomcamp/) to be notified if we run a live cohort again.
 
 Self-paced steps:
 
