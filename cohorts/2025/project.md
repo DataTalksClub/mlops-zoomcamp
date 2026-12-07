@@ -10,22 +10,22 @@ Remember that to pass the project, you must evaluate 3 peers. If you don't do th
 
 ### Project Attempt #1
 
-* Project: https://courses.datatalks.club/mlops-zoomcamp-2025/project/project1
-* Review: https://courses.datatalks.club/mlops-zoomcamp-2025/project/project1/eval
+* Project: https://datatalks.club/courses/mlops-zoomcamp-2025/project/project1
+* Review: https://datatalks.club/courses/mlops-zoomcamp-2025/project/project1/eval
 
 
 ### Project Attempt #2
 
-* Project: https://courses.datatalks.club/mlops-zoomcamp-2025/project/project2
-* Review: https://courses.datatalks.club/mlops-zoomcamp-2025/project/project2/eval
+* Project: https://datatalks.club/courses/mlops-zoomcamp-2025/project/project2
+* Review: https://datatalks.club/courses/mlops-zoomcamp-2025/project/project2/eval
 
 ### Project Attempt #3
 
-* Project: https://courses.datatalks.club/mlops-zoomcamp-2025/project/project3
-* Review: https://courses.datatalks.club/mlops-zoomcamp-2025/project/project3/eval
+* Project: https://datatalks.club/courses/mlops-zoomcamp-2025/project/project3
+* Review: https://datatalks.club/courses/mlops-zoomcamp-2025/project/project3/eval
 
 
-> **Important**: update your "Certificate name" here: https://courses.datatalks.club/mlops-zoomcamp-2025/enrollment -
+> **Important**: update your "Certificate name" here: https://datatalks.club/courses/mlops-zoomcamp-2025/enrollment -
 this is what we will use when generating certificates for you.
 
 
