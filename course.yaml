@@ -19,19 +19,19 @@ cohorts:
     content: cohorts/2022
     legacy: true
 description: |
-  MLOps Zoomcamp is a completely free, hands-on course on productionizing machine learning services, from training and experimentation through to deployment and monitoring.
+  MLOps Zoomcamp is a free course on running machine learning models in production, from training to deployment and monitoring.
 
-  Six modules cover experiment tracking and model management with MLflow, workflow orchestration and ML pipelines, online and batch model deployment, model monitoring, and engineering best practices such as testing, CI/CD, and infrastructure as code. A final project ties them together into an end-to-end system. All materials are available for self-paced study.
-outcome: Learn practical aspects of productionizing ML services, from training and experimentation to deployment and monitoring.
+  In six modules, you track experiments and manage models with MLflow, then build ML pipelines with a workflow orchestrator. You deploy models online and in batch, and monitor them. In the last module, you add testing, CI/CD, and infrastructure as code. In the final project, you combine these into one end-to-end system. All materials are available for self-paced study.
+outcome: Learn to deploy, monitor, and maintain ML models in production, with experiment tracking and orchestration.
 starting_point: You have trained a model and want to learn how to productionize and operate it.
 prerequisites: You know Python, Docker basics, and the machine learning workflow, with about a year of programming experience.
 progression:
   - heading: Start with a model you have trained
-    description: I want a dependable way to track, deploy, and maintain machine learning work after training ends.
+    description: You can train a model but haven't deployed, monitored, or maintained one in production.
   - heading: Practice experiment tracking, orchestration, deployment and monitoring
-    description: I practice experiment tracking, orchestration, deployment, monitoring, testing, and infrastructure automation.
+    description: You use MLflow for experiments, build ML pipelines, and deploy models online and in batch.
   - heading: Finish with an end-to-end machine learning service
-    description: I connect the production workflow in a final project that can be run, observed, and improved.
+    description: You build a final project that trains, deploys, and monitors a model end to end.
 urls:
   repository: https://github.com/DataTalksClub/mlops-zoomcamp
   docs: https://datatalks.club/docs/courses/mlops-zoomcamp/
