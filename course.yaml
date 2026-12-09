@@ -23,7 +23,7 @@ description: |
 
   In six modules, you track experiments and manage models with MLflow, then build ML pipelines with a workflow orchestrator. You deploy models online and in batch, and monitor them. In the last module, you add testing, CI/CD, and infrastructure as code. In the final project, you combine these into one end-to-end system. All materials are available for self-paced study.
 outcome: Learn to deploy, monitor, and maintain ML models in production, with experiment tracking and orchestration.
-starting_point: You have trained a model and want to learn how to productionize and operate it.
+starting_point: You've trained a model and want to learn how to deploy and run it in production.
 prerequisites: You know Python, Docker basics, and the machine learning workflow, with about a year of programming experience.
 progression:
   - heading: Start with a model you have trained
