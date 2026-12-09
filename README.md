@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">
-    MLOps Zoomcamp: A Free 9-Week Course on Productionizing ML Services
+    MLOps Zoomcamp: A Free Course on Productionizing ML Services
 </h1>
 
 <p align="center">
@@ -42,7 +42,7 @@ Master the fundamentals of MLOps, from training and experimentation to deploymen
 
 ## About the Course
 
-MLOps (machine learning operations) is a must-know skill for many data professionals. This free 9-week course teaches the fundamentals of MLOps, from training and experimentation to deployment and monitoring, through structured modules, hands-on workshops, and a final project. Each module introduces core MLOps concepts and tools.
+MLOps (machine learning operations) is a must-know skill for many data professionals. This free, self-paced course teaches the fundamentals of MLOps, from training and experimentation to deployment and monitoring, through structured modules, hands-on workshops, and a final project. Each module introduces core MLOps concepts and tools.
 
 ## Who Should Join
 
