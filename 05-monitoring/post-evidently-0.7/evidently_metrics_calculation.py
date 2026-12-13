@@ -93,16 +93,14 @@ def calculate_metrics_postgresql(i):
 @flow
 def batch_monitoring_backfill():
 	prep_db()
-	last_send = datetime.datetime.now() - datetime.timedelta(seconds=10)
+	next_send = time.monotonic()
 	for i in range(0, 27):
-		calculate_metrics_postgresql(i)
+		delay = next_send - time.monotonic()
+		if delay > 0:
+			time.sleep(delay)
+		next_send = time.monotonic() + SEND_TIMEOUT
 
-		new_send = datetime.datetime.now()
-		seconds_elapsed = (new_send - last_send).total_seconds()
-		if seconds_elapsed < SEND_TIMEOUT:
-			time.sleep(SEND_TIMEOUT - seconds_elapsed)
-		while last_send < new_send:
-			last_send = last_send + datetime.timedelta(seconds=10)
+		calculate_metrics_postgresql(i)
 		logging.info("data sent")
 
 if __name__ == '__main__':
