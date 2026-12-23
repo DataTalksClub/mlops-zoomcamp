@@ -12,7 +12,7 @@
 
 ## [3.5 Deploying: Running operations in production](3.5/README.md)
 
-## [3.6 Homework](../cohorts/2024/03-orchestration/homework.md).
+## [3.6 Homework](homework.md).
 
 ## Quickstart
 
@@ -34,5 +34,5 @@ Did you take notes? Add them here:
 
 ### Notes previous editions
 
-- [2022 Prefect notes](../cohorts/2022/03-orchestration/README.md)
-- [2023 Prefect notes](../cohorts/2023/03-orchestration/prefect/README.md)
+- [2022 Prefect notes](../../2022/03-orchestration/README.md)
+- [2023 Prefect notes](../../2023/03-orchestration/prefect/README.md)

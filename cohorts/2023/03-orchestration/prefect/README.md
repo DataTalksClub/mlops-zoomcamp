@@ -28,7 +28,7 @@ This section of the repo contains Python code to accompany the videos that show 
 
 ## 3.7 Homework
 
-More information [here](../cohorts/2023/03-orchestration/homework.md).
+More information [here](../homework.md).
 
 ## Quick setup
 
@@ -74,4 +74,4 @@ Did you take notes? Add them here:
 
 ### Notes 2022 Edition
 
-To read the notes from the previous edition, see [here](../cohorts/2022/03-orchestration/README.md)
+To read the notes from the previous edition, see [here](../../../2022/03-orchestration/README.md)
