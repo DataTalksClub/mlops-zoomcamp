@@ -45,3 +45,25 @@ instructors:
     url: https://www.linkedin.com/in/agrigorev/
   - name: Emeli Dral
     url: https://www.linkedin.com/in/emelidral/
+syllabus:
+  - title: "Module 1: Introduction"
+    slug: 01-intro
+    summary: "Train a ride-duration model while learning the lifecycle and maturity levels of production ML systems."
+  - title: "Module 2: Experiment Tracking & Model Management"
+    slug: 02-experiment-tracking
+    summary: "Track experiments and manage model artifacts and registry stages with MLflow."
+  - title: "Module 3: Orchestration & ML Pipelines"
+    slug: 03-orchestration
+    summary: "Turn notebook code into an orchestrated, repeatable ML pipeline."
+  - title: "Module 4: Model Deployment"
+    slug: 04-deployment
+    summary: "Deploy models for web, streaming, and batch inference with containers and cloud services."
+  - title: "Module 5: Model Monitoring"
+    slug: 05-monitoring
+    summary: "Monitor model and data quality with Evidently, PostgreSQL, and Grafana dashboards."
+  - title: "Module 6: Best Practices"
+    slug: 06-best-practices
+    summary: "Test and automate an ML service with pytest, integration checks, quality tools, and infrastructure as code."
+  - title: "Final Project"
+    project: project1
+    summary: "Integrate everything covered in the course into an end-to-end MLOps pipeline."
